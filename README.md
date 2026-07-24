@@ -1,39 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✨ Jass Portfolio
 
-## Getting Started
+A modern, interactive developer portfolio built to showcase my skills, projects, experience, and journey as a Software Developer.
 
-First, run the development server:
+The portfolio focuses on smooth interactions, motion, responsive design, and a clean visual experience rather than being just a static resume website.
+
+## 👩‍💻 About Me
+
+Hi, I'm **Jasmankaur Bal**, a Computer Science graduate and Software Developer passionate about building thoughtful and interactive digital experiences.
+
+I enjoy working across frontend and backend development while continuously exploring AI, automation, and modern web technologies.
+
+## 🚀 Tech Stack
+
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* JavaScript
+* Tailwind CSS
+* Framer Motion
+
+### Backend
+
+* Node.js
+* Express.js
+* Python
+* FastAPI
+* REST APIs
+
+### Databases
+
+* MySQL
+* MongoDB
+* PostgreSQL
+
+### Tools & Technologies
+
+* Git & GitHub
+* Docker
+* Postman
+* Figma
+* Vercel
+* VS Code
+
+## ✨ Portfolio Features
+
+* Interactive animated landing experience
+* Cursor-responsive background effects
+* Smooth page transitions and animations
+* Responsive design for desktop and mobile
+* Skills showcase with technology icons
+* Interactive project showcase
+* Education and experience sections
+* Resume access
+* Contact form with API integration
+* GitHub and LinkedIn integration
+* Modern component-based architecture
+
+## 📂 Project Structure
+
+```text
+jass-portfolio/
+│
+├── public/
+│   └── assets/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── data/
+│   └── lib/
+│
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+└── README.md
+```
+
+## ⚙️ Run Locally
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Move into the project directory:
+
+```bash
+cd jass-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏗️ Production Build
 
-## Learn More
+Create an optimized production build:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Run the production version:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm start
+```
 
-## Deploy on Vercel
+## 📬 Contact
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+I'm open to opportunities in **Software Development, Frontend Development, Full-Stack Development, and AI-powered applications**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Jasmankaur Bal**
 
+* GitHub: JasmankaurBal
+* LinkedIn: Jasmankaur Bal
 
-Packages
+---
+
+Built with curiosity, code, and a lot of experimentation. ✨
